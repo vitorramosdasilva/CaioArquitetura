@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arquitetura Moderna</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { scroll-behavior: smooth; }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') center/cover no-repeat;
+      height: 100vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .overlay {
+      background: rgba(0,0,0,0.6);
+      padding: 40px;
+      border-radius: 10px;
+    }
+    .cliente-card {
+      border: none;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      border-radius: 15px;
+      padding: 20px;
+      height: 100%;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">ArqDesign</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#clientes">Clientes</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="overlay">
+    <h1>Arquitetura Moderna & Funcional</h1>
+    <p>Projetos exclusivos que transformam espaços</p>
+    <a href="#contato" class="btn btn-primary">Fale Conosco</a>
+  </div>
+</section>
+
+<!-- Sobre -->
+<section id="sobre" class="py-5">
+  <div class="container text-center">
+    <h2>Sobre Nós</h2>
+    <p>Somos especialistas em projetos arquitetônicos residenciais e comerciais, focados em inovação, estética e funcionalidade.</p>
+  </div>
+</section>
+
+<!-- Projetos -->
+<section id="projetos" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Projetos</h2>
+    <div class="row">
+      <div class="col-md-4">
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156" class="img-fluid rounded">
+      </div>
+      <div class="col-md-4">
+        <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511" class="img-fluid rounded">
+      </div>
+      <div class="col-md-4">
+        <img src="https://images.unsplash.com/photo-1507089947367-19c1da9775ae" class="img-fluid rounded">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Clientes -->
+<section id="clientes" class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="mb-5">Nossos Clientes</h2>
+    <div class="row g-4 align-items-center justify-content-center">
+      <div class="col-6 col-md-3">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Policia_Militar_do_Estado_de_Sao_Paulo_logo.svg" class="img-fluid" alt="Polícia Militar SP">
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Magazine_Luiza_logo.png" class="img-fluid" alt="Magazine Luiza">
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Carrefour_logo.png" class="img-fluid" alt="Carrefour">
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/McDonald%27s_Golden_Arches.svg" class="img-fluid" alt="McDonald's">
+      </div>
+    </div>
+    <p class="mt-4 text-muted">Empresas que confiam no nosso trabalho</p>
+  </div>
+</section>
+
+<!-- Contato -->
+<section id="contato" class="py-5">
+  <div class="container text-center">
+    <h2>Contato</h2>
+    <p>Clique no botão abaixo para falar diretamente no WhatsApp</p>
+    
+    <!-- BOTÃO WHATSAPP -->
+    <a href="https://wa.me/5511999999999" target="_blank" class="btn btn-success btn-lg">
+      Falar no WhatsApp
+    </a>
+
+  </div>
+</section>
+
+<footer class="bg-dark text-white text-center p-3">
+  <p>© 2026 ArqDesign - Todos os direitos reservados</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
